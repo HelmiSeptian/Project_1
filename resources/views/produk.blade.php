@@ -7,7 +7,6 @@
     <h1 class="text-3xl font-semibold text-gray-800">Produk</h1>
   </div>
 
-  <!-- STATS -->
   <div class="grid grid-cols-3 gap-4 mb-6">
     <div class="bg-white p-4 rounded-xl shadow text-center">
       <p class="text-gray-500 text-sm">Total Produk</p>
@@ -25,23 +24,19 @@
     </div>
   </div>
 
-  <!-- TOOLBAR -->
   <div class="flex items-center justify-between mb-6">
 
-    <!-- SEARCH -->
     <input 
       type="text" 
       placeholder="Cari produk..."
       class="w-80 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400"
     >
 
-    <!-- BUTTON -->
     <button class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-lg text-sm">
       + Tambah Produk
     </button>
   </div>
 
-  <!-- FILTER -->
   <div class="flex gap-2 mb-6">
     <button class="px-3 py-1 bg-blue-500 text-white rounded-full text-sm">All</button>
     <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">Dress</button>
@@ -49,10 +44,7 @@
     <button class="px-3 py-1 bg-gray-200 rounded-full text-sm">Outer</button>
   </div>
 
-  <!-- CARD -->
   <div class="grid grid-cols-3 gap-6">
-
-    <!-- CARD 1 -->
     <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
       <div class="h-40 bg-gradient-to-r from-blue-400 to-purple-500"></div>
 
@@ -77,7 +69,6 @@
       </div>
     </div>
 
-    <!-- CARD 2 -->
     <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
       <div class="h-40 bg-gradient-to-r from-green-400 to-blue-500"></div>
 
@@ -102,7 +93,6 @@
       </div>
     </div>
 
-    <!-- CARD 3 -->
     <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
       <div class="h-40 bg-gradient-to-r from-pink-400 to-orange-400"></div>
 
@@ -129,6 +119,6 @@
 
   </div>
 
-</div>
+</d
 
 @include('footer')
