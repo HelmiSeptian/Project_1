@@ -2,7 +2,7 @@
 <!-- Ini buat sidebar guys -->
 {{-- @include('header') --}}
 @include('sidebar')
-@include('produk')
+{{-- @include('produk') --}}
 {{-- @include('footer') --}}
    
 </div>
