@@ -1,3 +1,4 @@
+</div>
 <style>
     @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&display=swap');
     .font-brand {
