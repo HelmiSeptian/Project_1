@@ -6,4 +6,8 @@ Route::get('/home', function () {
     return view('home');
 });
 
+Route::get('/pesanan', function () {
+    return view('halaman_pesanan');
+});
+
 Route::redirect('/','home');

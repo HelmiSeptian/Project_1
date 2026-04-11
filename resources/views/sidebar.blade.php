@@ -10,6 +10,10 @@
                  Dashboard
             </a>
         </li>
+              <a href="{{ url('/pesanan') }}" class="flex items-center p-2 rounded hover:bg-gray-100 hover:text-purple-600 transition-colors duration-200 font-medium text-gray-700">
+            Pesanan
+        </a>
+    </li>
         <li>
             <a href="#" class="flex items-center p-2 rounded hover:bg-gray-100 hover:text-purple-600 transition-colors duration-200 font-medium text-gray-700">
                 Profil
