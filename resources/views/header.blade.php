@@ -10,3 +10,18 @@
     <title>Pengelolaan Produk</title>
 </head>
 <body>
+    
+  <header class="w-full flex justify-between items-center py-4 px-8 border border-gray-600">
+    
+    <div class="flex items-center">
+      <span class="text-lg font-bold">Dashboard</span>
+    </div>
+
+    <nav class="flex space-x-4">
+      <a href="#" class="py-2 px-4 rounded-full border border-black">Home</a>
+      <a href="#" class="py-2 px-4 rounded-full border border-black">Contact</a>
+      <a href="#" class="py-2 px-4 rounded-full bg-black text-white">Login</a>
+    </nav>
+
+  </header>
+</body>
